@@ -1,0 +1,15 @@
+/* Nếu muốn charset thì phải để ngay đầu */
+@charset "UTF-8";
+
+/* import font trước */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+/* tailwind phải ở dưới @import */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* custom global styles */
+* {
+  font-family: 'Outfit', sans-serif;
+}
